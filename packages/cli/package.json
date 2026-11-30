@@ -1,0 +1,26 @@
+{
+  "name": "@slophouse/cli",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nttcom-ic/slophouse.git",
+    "directory": "packages/cli"
+  },
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./config": "./src/config.ts"
+  },
+  "dependencies": {
+    "@slophouse/core": "workspace:*",
+    "@slophouse/detectors": "workspace:*",
+    "@slophouse/fixer": "workspace:*",
+    "@slophouse/renderer": "workspace:*",
+    "@slophouse/reporter": "workspace:*",
+    "@slophouse/scorer": "workspace:*",
+    "commander": "^12.1.0",
+    "zod": "^3.24.1"
+  }
+}

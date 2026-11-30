@@ -1,0 +1,19 @@
+{
+  "name": "@slophouse/reporter",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nttcom-ic/slophouse.git",
+    "directory": "packages/reporter"
+  },
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@slophouse/core": "workspace:*",
+    "@slophouse/scorer": "workspace:*"
+  }
+}

@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest a new feature, option, or fingerprint
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: English or Japanese is fine. / 日本語でも構いません。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: For new fingerprints, include real-world examples (screenshots/URLs) of both pages that should be flagged and pages that should not.

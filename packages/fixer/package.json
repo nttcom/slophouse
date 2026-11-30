@@ -1,0 +1,19 @@
+{
+  "name": "@slophouse/fixer",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nttcom-ic/slophouse.git",
+    "directory": "packages/fixer"
+  },
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.117.1",
+    "@slophouse/core": "workspace:*"
+  }
+}

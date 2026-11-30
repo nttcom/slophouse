@@ -1,0 +1,21 @@
+{
+  "name": "@slophouse/detectors",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nttcom-ic/slophouse.git",
+    "directory": "packages/detectors"
+  },
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./browser": "./src/browser/index.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.117.1",
+    "@slophouse/core": "workspace:*",
+    "playwright": "^1.49.1"
+  }
+}

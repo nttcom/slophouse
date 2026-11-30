@@ -1,0 +1,61 @@
+{
+  "name": "slophouse",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nttcom-ic/slophouse.git"
+  },
+  "homepage": "https://github.com/nttcom-ic/slophouse#readme",
+  "bugs": "https://github.com/nttcom-ic/slophouse/issues",
+  "keywords": [
+    "lint",
+    "linter",
+    "ai",
+    "slop",
+    "design-qa",
+    "ui",
+    "screenshot",
+    "playwright",
+    "lighthouse",
+    "vlm"
+  ],
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.14.0",
+  "description": "\"AIらしさ\" diagnostic linter (Lighthouse-style)",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "slophouse": "./bin/slophouse.mjs"
+  },
+  "scripts": {
+    "analyze": "node --import tsx bin/slophouse.mjs",
+    "slop": "node --import tsx bin/slophouse.mjs analyze",
+    "build": "pnpm --filter @slophouse/extension build",
+    "typecheck": "tsc -p tsconfig.base.json --noEmit && pnpm typecheck:ext",
+    "typecheck:ext": "tsc -p packages/extension/tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@slophouse/core": "workspace:*",
+    "@slophouse/detectors": "workspace:*",
+    "@slophouse/renderer": "workspace:*",
+    "@slophouse/reporter": "workspace:*",
+    "@slophouse/scorer": "workspace:*",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "dependencies": {
+    "@slophouse/cli": "workspace:*"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp"
+    ]
+  }
+}

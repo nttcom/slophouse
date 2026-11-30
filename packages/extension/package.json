@@ -1,0 +1,28 @@
+{
+  "name": "@slophouse/extension",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nttcom-ic/slophouse.git",
+    "directory": "packages/extension"
+  },
+  "private": true,
+  "type": "module",
+  "description": "Slophouse Chrome 拡張 (MV3)。method-A ルールを content script で実行し、サイドパネルに指紋レポートを表示する。",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@slophouse/core": "workspace:*",
+    "@slophouse/detectors": "workspace:*",
+    "@slophouse/scorer": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.287",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2"
+  }
+}

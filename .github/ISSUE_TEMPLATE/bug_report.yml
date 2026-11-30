@@ -1,0 +1,36 @@
+name: Bug report
+description: Report a bug (crash, wrong behavior, broken report output)
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect instead? English or Japanese is fine. / 日本語でも構いません。
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: How to reproduce
+      description: Command you ran (CLI) or steps in the extension, plus the target URL or a minimal HTML file.
+      placeholder: |
+        1. pnpm slop https://example.com
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      placeholder: |
+        OS:
+        Node.js:
+        Slophouse version / commit:
+        Interface: CLI / Chrome extension
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / report output
+      description: Error output, or the JSON report if relevant.
+      render: shell

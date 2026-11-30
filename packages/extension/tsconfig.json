@@ -1,0 +1,8 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["chrome"]
+  },
+  "include": ["src/**/*.ts", "e2e/**/*.ts", "tsup.config.ts"],
+  "exclude": ["node_modules", "dist"]
+}

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.report.html
+slophouse-report.html
+slophouse-reports/
+*.log
+.DS_Store
+
+.env
+.env.*
+!.env.example
+
+*.tsbuildinfo
+coverage/
+test-results/
+playwright-report/

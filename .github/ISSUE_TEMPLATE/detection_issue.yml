@@ -1,0 +1,32 @@
+name: Detection issue (false positive / false negative)
+description: A fingerprint was wrongly detected, or an obvious one was missed
+labels: [detection]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - False positive (flagged but shouldn't be)
+        - False negative (should be flagged but wasn't)
+    validations:
+      required: true
+  - type: input
+    id: fingerprint
+    attributes:
+      label: Fingerprint / rule
+      description: The fingerprint name or detectorId (e.g. emoji-as-icon)
+    validations:
+      required: true
+  - type: textarea
+    id: target
+    attributes:
+      label: Target page
+      description: URL or minimal HTML reproduction. A screenshot of the relevant area helps a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: expectation
+    attributes:
+      label: Why is the current result wrong?
+      description: English or Japanese is fine. / 日本語でも構いません。
