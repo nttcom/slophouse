@@ -16,6 +16,6 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^0.117.1",
     "@slophouse/core": "workspace:*",
-    "playwright": "^1.49.1"
+    "playwright": "^1.65.2"
   }
 }
