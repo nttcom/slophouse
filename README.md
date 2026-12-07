@@ -2,7 +2,7 @@
 
 This repository is the official implementation of **"Slophouse: WebサイトにおけるAIらしさの監査ツール" (Slophouse: An Auditing Tool for AI-ness of Websites)**, presented at [WISS 2026](https://www.wiss.org/WISS2026/) (the 34th Workshop on Interactive Systems and Software).
 
-[[Paper (PDF, Japanese)](https://www.wiss.org/WISS2026Proceedings/data/paper/022.pdf)] [[Proceedings](https://www.wiss.org/WISS2026Proceedings/)]
+[[Paper (PDF, Japanese)](docs/wiss2026-paper.pdf)] [[Proceedings](https://www.wiss.org/WISS2026Proceedings/)]
 
 **Authors**: Yudai Yamamoto, Ryota Matsui, Kazuhiro Arai, Rei Shibamiya, Kenji Miyama (NTT DOCOMO BUSINESS, Inc.)
 
